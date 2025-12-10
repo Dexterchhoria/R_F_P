@@ -48,7 +48,7 @@ Return a JSON object with the following structure:
 If any information is not provided, use null or empty array. Be precise with numbers and dates.`;
 
     const completion = await groq.chat.completions.create({
-      model: 'llama-3.1-70b-versatile', // Free Groq model
+      model: 'llama-3.3-70b-versatile', // Current Groq model
       messages: [
         { role: 'system', content: 'You are a procurement expert who extracts structured data from natural language. Always respond with valid JSON only.' },
         { role: 'user', content: prompt }
@@ -108,7 +108,7 @@ Return a JSON object with the following structure:
 }`;
 
     const completion = await groq.chat.completions.create({
-      model: 'llama-3.1-70b-versatile', // Free Groq model
+      model: 'llama-3.3-70b-versatile', // Current Groq model
       messages: [
         { role: 'system', content: 'You are a procurement expert who extracts structured proposal data from vendor emails. Always respond with valid JSON only.' },
         { role: 'user', content: prompt }
@@ -171,7 +171,7 @@ Return a JSON object with the following structure:
 }`;
 
     const completion = await groq.chat.completions.create({
-      model: 'llama-3.1-70b-versatile', // Free Groq model
+      model: 'llama-3.3-70b-versatile', // Current Groq model
       messages: [
         { role: 'system', content: 'You are a procurement expert who evaluates and compares vendor proposals objectively. Always respond with valid JSON only.' },
         { role: 'user', content: prompt }
@@ -201,7 +201,7 @@ Proposal: ${JSON.stringify(proposalData, null, 2)}
 Focus on: price, how well it meets requirements, delivery time, and any notable terms.`;
 
     const completion = await groq.chat.completions.create({
-      model: 'llama-3.1-70b-versatile', // Free Groq model
+      model: 'llama-3.3-70b-versatile', // Current Groq model
       messages: [
         { role: 'system', content: 'You are a procurement expert providing concise proposal summaries.' },
         { role: 'user', content: prompt }
